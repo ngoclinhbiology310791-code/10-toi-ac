@@ -1,7 +1,9 @@
 {
   "name": "Thập Tông Tội",
   "short_name": "Thập Tông Tội",
-  "start_url": "./index.html",
+  "description": "Series trinh thám nghe qua mười chương, mỗi chương một tội trong Thập ác nghiệp.",
+  "lang": "vi",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0c0a09",
